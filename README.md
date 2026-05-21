@@ -8,7 +8,7 @@ Nama Proyek / Aplikasi: SoleClean (Sistem Manajemen Stok & Antrean Jasa Cuci Sep
 
 Jumlah Anggota: 3 orang
 
-Repositori: 
+Repositori: https://github.com/BaridNst/Kelompok-9
 ---
 Anggota & Role
 
