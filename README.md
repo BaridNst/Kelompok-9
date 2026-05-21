@@ -2,9 +2,9 @@ Identitas Kelompok
 
 ---
 
-Nama Kelompok: Kelompok 9
+Nama Kelompok: `Kelompok 9`
 
-Nama Proyek / Aplikasi: SoleClean (Sistem Manajemen Stok & Antrean Jasa Cuci Sepatu)
+Nama Proyek / Aplikasi: SoleClean RKTI (Sistem Manajemen Stok & Antrean Jasa Cuci Sepatu)
 
 Jumlah Anggota: 3 orang
 
@@ -13,21 +13,21 @@ Repositori: https://github.com/BaridNst/Kelompok-9
 Anggota & Role
 
 Anggota 1
-- Nama Lengkap: `[Nama Anggota 1]`
-- NIM: `[NIM Anggota 1]`
-- Role: `Frontend Developer`
+- Nama Lengkap: `Ajmalussirah`
+- NIM: `230705048`
+- Role: `Frontend`
 - Teknologi: `React.js, Tailwind CSS, Axios, Context API`
 
 Anggota 2
-- Nama Lengkap: `[Nama Anggota 2]`
-- NIM: `[NIM Anggota 2]`
-- Role: `Backend Developer`
+- Nama Lengkap: `A Barid Dinda Khair Nasution`
+- NIM: `230705197`
+- Role: `Backend`
 - Teknologi: `Laravel 11, Guzzle HTTP Client, Laravel Sanctum, MySQL Driver`
 
 Anggota 3
-- Nama Lengkap: `[Nama Anggota 3]`
-- NIM: `[NIM Anggota 3]`
-- Role: `DevOps Engineer`
+- Nama Lengkap: `Muhammad Abiyyi Thufail`
+- NIM: `230705146`
+- Role: `DevOps`
 - Teknologi: `MySQL, Docker, GitHub Actions, Nginx, Render.com`
 
 ---
